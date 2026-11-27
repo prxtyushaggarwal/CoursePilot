@@ -341,7 +341,7 @@
           <div class="flex items-center justify-between">
             <h3 class="text-base font-bold text-white flex items-center gap-2">
               <i class="fa-solid fa-list-check text-emerald-400"></i>
-              <span>Subject Marks & Scaled Weightage Breakdown</span>
+              <span>Subject Marks & Scaled Weightage Breakdown (Exams marked "Yet to be evaluated" are excluded from current score)</span>
             </h3>
             <span class="text-xs text-slate-400">Total Weightage = 100% per subject</span>
           </div>
@@ -685,15 +685,16 @@
         id: "c_cse111",
         code: "CSE111",
         title: "Orientation to Computing",
-        credits: 3,
+        credits: 2,
+        targetAtt: 85,
         daysToExam: 15,
         attScore: 5, attWeight: 30,
-        ca1: 25, ca2: 24, ca3: 26, ca4: 25, caWeight: 70,
-        mttMarks: 0, mttMax: 0, mttWeight: 0,
-        ettMarks: 0, ettMax: 0, ettWeight: 0,
-        ett2Marks: 0, ett2Max: 0, ett2Weight: 0,
+        ca1: 25, ca2: 24, ca3: 26, ca4: 25, caWeight: 70, caMax: 30,
+        mttMarks: 0, mttMax: 0, mttWeight: 0, mttPending: false,
+        ettMarks: 0, ettMax: 0, ettWeight: 0, ettPending: false,
+        ett2Marks: 0, ett2Max: 0, ett2Weight: 0, ett2Pending: false,
         attPresent: 23, attDL: 1, attAbsent: 2, attCancelled: 0,
-        caRule: "4 CAs (All 4 counted, 70% weight)",
+        caRule: "4 CAs (All 4 counted out of 30, 70% weight)",
         units: [
           { id: "u1", num: 1, title: "Computer Systems, Memories & Programming Languages", score: 85, status: "completed" },
           { id: "u2", num: 2, title: "Operating Systems Basics & Windows File System", score: 75, status: "completed" },
@@ -707,15 +708,16 @@
         id: "c_cse326",
         code: "CSE326",
         title: "Internet Programming",
-        credits: 4,
+        credits: 2,
+        targetAtt: 85,
         daysToExam: 5,
         attScore: 5, attWeight: 5,
-        ca1: 24, ca2: 28, ca3: 27, caWeight: 45,
-        mttMarks: 0, mttMax: 0, mttWeight: 0,
-        ettMarks: 48, ettMax: 60, ettWeight: 50,
-        ett2Marks: 0, ett2Max: 0, ett2Weight: 0,
+        ca1: 24, ca2: 28, ca3: 27, caWeight: 45, caMax: 30,
+        mttMarks: 0, mttMax: 0, mttWeight: 0, mttPending: false,
+        ettMarks: 48, ettMax: 60, ettWeight: 50, ettPending: true,
+        ett2Marks: 0, ett2Max: 0, ett2Weight: 0, ett2Pending: false,
         attPresent: 22, attDL: 2, attAbsent: 2, attCancelled: 1,
-        caRule: "3 CAs (Best of CA1 & CA2 + CA3 mandatory, 45% weight)",
+        caRule: "3 CAs (Best 1 of CA1 & CA2 + CA3 mandatory, 45% weight)",
         units: [
           { id: "u1", num: 1, title: "HTML Fundamentals, Document Structure & Links/Media", score: 85, status: "completed" },
           { id: "u2", num: 2, title: "Advanced HTML: Complex Tables & Interactive Forms", score: 70, status: "completed" },
@@ -729,15 +731,16 @@
         id: "c_int108",
         code: "INT108",
         title: "Python Programming",
-        credits: 3,
+        credits: 4,
+        targetAtt: 85,
         daysToExam: 9,
         attScore: 5, attWeight: 5,
-        ca1: 26, ca2: 25, ca3: 28, caWeight: 35,
-        mttMarks: 24, mttMax: 30, mttWeight: 15,
-        ettMarks: 82, ettMax: 100, ettWeight: 25,
-        ett2Marks: 32, ett2Max: 40, ett2Weight: 20,
+        ca1: 18, ca2: 17, ca3: 19, caWeight: 35, caMax: 20,
+        mttMarks: 24, mttMax: 30, mttWeight: 15, mttPending: false,
+        ettMarks: 82, ettMax: 100, ettWeight: 25, ettPending: true,
+        ett2Marks: 32, ett2Max: 40, ett2Weight: 20, ett2Pending: true,
         attPresent: 28, attDL: 2, attAbsent: 2, attCancelled: 1,
-        caRule: "3 CAs (All 3 mandatory, 35% weight)",
+        caRule: "3 CAs (Best 2 of 3 counted out of 20, 35% weight)",
         units: [
           { id: "u1", num: 1, title: "Programming Environment Setup, Variables & Expressions", score: 90, status: "completed" },
           { id: "u2", num: 2, title: "Conditional & Iterative Statements (Loops & Branching)", score: 85, status: "completed" },
@@ -751,13 +754,14 @@
         id: "c_int335",
         code: "INT335",
         title: "Design Thinking",
-        credits: 2,
+        credits: 3,
+        targetAtt: 85,
         daysToExam: 8,
         attScore: 5, attWeight: 5,
-        ca1: 22, ca2: 26, ca3: 28, caWeight: 25,
-        mttMarks: 25, mttMax: 30, mttWeight: 20,
-        ettMarks: 50, ettMax: 60, ettWeight: 50,
-        ett2Marks: 0, ett2Max: 0, ett2Weight: 0,
+        ca1: 22, ca2: 26, ca3: 28, caWeight: 25, caMax: 30,
+        mttMarks: 25, mttMax: 30, mttWeight: 20, mttPending: false,
+        ettMarks: 50, ettMax: 60, ettWeight: 50, ettPending: true,
+        ett2Marks: 0, ett2Max: 0, ett2Weight: 0, ett2Pending: false,
         attPresent: 18, attDL: 1, attAbsent: 2, attCancelled: 0,
         caRule: "3 CAs (Best 1 of CA1 & CA2 + CA3 mandatory, 25% weight)",
         units: [
@@ -773,15 +777,16 @@
         id: "c_mec136",
         code: "MEC136",
         title: "Engineering Drawing with AutoCAD",
-        credits: 3,
+        credits: 4,
+        targetAtt: 85,
         daysToExam: 12,
         attScore: 5, attWeight: 5,
-        ca1: 22, ca2: 25, ca3: 21, caWeight: 25,
-        mttMarks: 29, mttMax: 40, mttWeight: 20,
-        ettMarks: 58, ettMax: 70, ettWeight: 50,
-        ett2Marks: 0, ett2Max: 0, ett2Weight: 0,
+        ca1: 22, ca2: 25, ca3: 21, caWeight: 25, caMax: 30,
+        mttMarks: 29, mttMax: 40, mttWeight: 20, mttPending: false,
+        ettMarks: 58, ettMax: 70, ettWeight: 50, ettPending: true,
+        ett2Marks: 0, ett2Max: 0, ett2Weight: 0, ett2Pending: false,
         attPresent: 20, attDL: 1, attAbsent: 3, attCancelled: 1,
-        caRule: "3 CAs (Best 2 of 3 counted, 25% weight)",
+        caRule: "3 CAs (Best 2 of 3 counted out of 30, 25% weight)",
         units: [
           { id: "u1", num: 1, title: "Introduction to Engineering Drawing, Scales & AutoCAD Basics", score: 75, status: "completed" },
           { id: "u2", num: 2, title: "Orthographic Projections of Points, Lines & 2D Geometries", score: 65, status: "completed" },
@@ -796,14 +801,15 @@
         code: "MTH165",
         title: "Mathematics for Engineers",
         credits: 4,
+        targetAtt: 85,
         daysToExam: 4,
         attScore: 5, attWeight: 5,
-        ca1: 21, ca2: 26, ca3: 20, caWeight: 25,
-        mttMarks: 28, mttMax: 30, mttWeight: 20,
-        ettMarks: 32, ettMax: 40, ettWeight: 50,
-        ett2Marks: 0, ett2Max: 0, ett2Weight: 0,
+        ca1: 21, ca2: 26, ca3: 20, caWeight: 25, caMax: 30,
+        mttMarks: 28, mttMax: 30, mttWeight: 20, mttPending: false,
+        ettMarks: 32, ettMax: 40, ettWeight: 50, ettPending: true,
+        ett2Marks: 0, ett2Max: 0, ett2Weight: 0, ett2Pending: false,
         attPresent: 18, attDL: 0, attAbsent: 6, attCancelled: 0,
-        caRule: "3 CAs (Best 2 of 3 counted, 25% weight)",
+        caRule: "3 CAs (Best 2 of 3 counted out of 30, 25% weight)",
         units: [
           { id: "u1", num: 1, title: "Linear Algebra: Rank, Eigenvalues, Eigenvectors & Cayley-Hamilton", score: 65, status: "completed" },
           { id: "u2", num: 2, title: "Differential & Integral Calculus: Higher-Order Derivatives & Integrals", score: 55, status: "completed" },
@@ -824,15 +830,39 @@
       isLoggedIn: true
     };
 
-    let appState = JSON.parse(localStorage.getItem('coursepilot_state_v4')) || {
+    let appState = JSON.parse(localStorage.getItem('coursepilot_state_v5')) || {
       currentDay: "Thursday",
       days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
       courses: initialAcademicCourses,
       dailyAttendanceLogs: {}
     };
 
+    if (appState && appState.courses) {
+      initialAcademicCourses.forEach(initC => {
+        let existing = appState.courses.find(c => c.code === initC.code);
+        if (existing) {
+          existing.credits = initC.credits;
+          existing.caRule = initC.caRule;
+          existing.caMax = initC.caMax;
+          existing.mttMax = initC.mttMax;
+          existing.mttWeight = initC.mttWeight;
+          existing.ettMax = initC.ettMax;
+          existing.ettWeight = initC.ettWeight;
+          if (existing.targetAtt === undefined) existing.targetAtt = 85;
+          if (existing.mttPending === undefined) existing.mttPending = initC.mttPending;
+          if (existing.ettPending === undefined) existing.ettPending = initC.ettPending;
+          if (existing.ett2Pending === undefined) existing.ett2Pending = initC.ett2Pending;
+          if (initC.code === 'INT108' && existing.ca1 > 20) {
+            existing.ca1 = 18; existing.ca2 = 17; existing.ca3 = 19;
+          }
+        } else {
+          appState.courses.push(initC);
+        }
+      });
+    }
+
     function saveState() {
-      localStorage.setItem('coursepilot_state_v4', JSON.stringify(appState));
+      localStorage.setItem('coursepilot_state_v5', JSON.stringify(appState));
       renderApp();
     }
 
@@ -850,7 +880,9 @@
 
     function calculateCourseScaledScore(c) {
       let attEarned = (Number(c.attScore) / 5) * Number(c.attWeight);
-      
+      let evalWeight = Number(c.attWeight);
+      let marksEarned = attEarned;
+
       let caScaled = 0;
       if (c.code === 'CSE111') {
         let sum = (Number(c.ca1)||0) + (Number(c.ca2)||0) + (Number(c.ca3)||0) + (Number(c.ca4)||0);
@@ -860,8 +892,8 @@
         let mandatory3 = Number(c.ca3)||0;
         caScaled = ((best12 + mandatory3) / 60) * Number(c.caWeight);
       } else if (c.code === 'INT108') {
-        let sum = (Number(c.ca1)||0) + (Number(c.ca2)||0) + (Number(c.ca3)||0);
-        caScaled = (sum / 90) * Number(c.caWeight);
+        let arr = [Number(c.ca1)||0, Number(c.ca2)||0, Number(c.ca3)||0].sort((a,b)=>b-a);
+        caScaled = ((arr[0] + arr[1]) / 40) * Number(c.caWeight);
       } else if (c.code === 'INT335') {
         let best12 = Math.max(Number(c.ca1)||0, Number(c.ca2)||0);
         let mandatory3 = Number(c.ca3)||0;
@@ -870,34 +902,62 @@
         let arr = [Number(c.ca1)||0, Number(c.ca2)||0, Number(c.ca3)||0].sort((a,b)=>b-a);
         caScaled = ((arr[0] + arr[1]) / 60) * Number(c.caWeight);
       }
+      evalWeight += Number(c.caWeight);
+      marksEarned += caScaled;
 
-      let mttEarned = c.mttMax > 0 ? (Number(c.mttMarks) / Number(c.mttMax)) * Number(c.mttWeight) : 0;
-      let ettEarned = c.ettMax > 0 ? (Number(c.ettMarks) / Number(c.ettMax)) * Number(c.ettWeight) : 0;
-      let ett2Earned = c.ett2Max > 0 ? (Number(c.ett2Marks) / Number(c.ett2Max)) * Number(c.ett2Weight) : 0;
+      let mttEarned = 0;
+      let isMttPending = c.mttWeight > 0 && !!c.mttPending;
+      if (c.mttWeight > 0 && !isMttPending && c.mttMax > 0) {
+        mttEarned = (Number(c.mttMarks) / Number(c.mttMax)) * Number(c.mttWeight);
+        evalWeight += Number(c.mttWeight);
+        marksEarned += mttEarned;
+      }
 
-      let totalScore = attEarned + caScaled + mttEarned + ettEarned + ett2Earned;
-      totalScore = Math.min(100, Math.round(totalScore * 10) / 10);
+      let ettEarned = 0;
+      let isEttPending = c.ettWeight > 0 && !!c.ettPending;
+      if (c.ettWeight > 0 && !isEttPending && c.ettMax > 0) {
+        ettEarned = (Number(c.ettMarks) / Number(c.ettMax)) * Number(c.ettWeight);
+        evalWeight += Number(c.ettWeight);
+        marksEarned += ettEarned;
+      }
+
+      let ett2Earned = 0;
+      let isEtt2Pending = (c.ett2Weight||0) > 0 && !!c.ett2Pending;
+      if ((c.ett2Weight||0) > 0 && !isEtt2Pending && (c.ett2Max||0) > 0) {
+        ett2Earned = (Number(c.ett2Marks) / Number(c.ett2Max)) * Number(c.ett2Weight);
+        evalWeight += Number(c.ett2Weight);
+        marksEarned += ett2Earned;
+      }
+
+      let normalizedPct = evalWeight > 0 ? (marksEarned / evalWeight) * 100 : 100;
+      normalizedPct = Math.min(100, Math.round(normalizedPct * 10) / 10);
 
       let grade = 'F';
       let gradePoint = 0;
-      if (totalScore >= 90) { grade = 'O'; gradePoint = 10; }
-      else if (totalScore >= 80) { grade = 'A+'; gradePoint = 9; }
-      else if (totalScore >= 70) { grade = 'A'; gradePoint = 8; }
-      else if (totalScore >= 60) { grade = 'B+'; gradePoint = 7; }
-      else if (totalScore >= 50) { grade = 'B'; gradePoint = 6; }
-      else if (totalScore >= 40) { grade = 'C'; gradePoint = 5; }
+      if (normalizedPct >= 90) { grade = 'O'; gradePoint = 10; }
+      else if (normalizedPct >= 80) { grade = 'A+'; gradePoint = 9; }
+      else if (normalizedPct >= 70) { grade = 'A'; gradePoint = 8; }
+      else if (normalizedPct >= 60) { grade = 'B+'; gradePoint = 7; }
+      else if (normalizedPct >= 50) { grade = 'B'; gradePoint = 6; }
+      else if (normalizedPct >= 40) { grade = 'C'; gradePoint = 5; }
       else { grade = 'F'; gradePoint = 0; }
 
       return {
         attEarned: attEarned.toFixed(1),
         caScaled: caScaled.toFixed(1),
-        mttEarned: mttEarned.toFixed(1),
-        ettEarned: ettEarned.toFixed(1),
-        ett2Earned: ett2Earned.toFixed(1),
-        totalScore,
+        mttEarned: isMttPending ? "Awaited" : mttEarned.toFixed(1),
+        ettEarned: isEttPending ? "Awaited" : ettEarned.toFixed(1),
+        ett2Earned: isEtt2Pending ? "Awaited" : ett2Earned.toFixed(1),
+        marksEarned: marksEarned.toFixed(1),
+        evalWeight,
+        totalScore: normalizedPct,
         grade,
         gradePoint,
-        creditPoints: (gradePoint * Number(c.credits)).toFixed(1)
+        creditPoints: (gradePoint * Number(c.credits)).toFixed(1),
+        isMttPending,
+        isEttPending,
+        isEtt2Pending,
+        isPartial: evalWeight < 100
       };
     }
 
@@ -915,6 +975,94 @@
       return { cgpa, totalCreditPoints, totalCredits };
     }
 
+    function calculateTargetAttendance(c, targetPct) {
+      const target = targetPct !== undefined && targetPct !== null ? Number(targetPct) : (Number(c.targetAtt) || 85);
+      const present = Number(c.attPresent) || 0;
+      const dl = Number(c.attDL) || 0;
+      const absent = Number(c.attAbsent) || 0;
+      const cancelled = Number(c.attCancelled) || 0;
+
+      const effectiveAttended = present + dl;
+      const totalHeld = effectiveAttended + absent;
+      const currentPct = totalHeld > 0 ? ((effectiveAttended / totalHeld) * 100) : 100;
+      const currentPctRounded = Math.round(currentPct * 10) / 10;
+
+      let canBunk = 0;
+      let mustAttend = 0;
+      let statusText = "";
+      let badgeClass = "";
+
+      if (target <= 0 || target >= 100) {
+        return {
+          target,
+          currentPct: currentPctRounded,
+          canBunk: 0,
+          mustAttend: 0,
+          statusText: "Target must be 1% to 99%",
+          badgeClass: "bg-slate-800 text-slate-400 border-slate-700"
+        };
+      }
+
+      if (currentPctRounded >= target) {
+        canBunk = Math.floor((100 * effectiveAttended - target * totalHeld) / target);
+        canBunk = Math.max(0, canBunk);
+        if (canBunk > 0) {
+          statusText = `Can safely bunk ${canBunk} class${canBunk > 1 ? 'es' : ''} for ≥${target}%`;
+          badgeClass = "bg-emerald-500/20 text-emerald-300 border-emerald-500/40";
+        } else {
+          statusText = `On the edge! 0 bunks left for ${target}%`;
+          badgeClass = "bg-amber-500/20 text-amber-300 border-amber-500/40";
+        }
+      } else {
+        mustAttend = Math.ceil((target * totalHeld - 100 * effectiveAttended) / (100 - target));
+        mustAttend = Math.max(1, mustAttend);
+        statusText = `Must attend next ${mustAttend} consecutive class${mustAttend > 1 ? 'es' : ''} for ${target}%`;
+        badgeClass = "bg-rose-500/20 text-rose-300 border-rose-500/40";
+      }
+
+      return {
+        target,
+        currentPct: currentPctRounded,
+        canBunk,
+        mustAttend,
+        statusText,
+        badgeClass,
+        effectiveAttended,
+        totalHeld,
+        cancelled
+      };
+    }
+
+    function updateCourseTarget(courseCode, targetVal) {
+      let c = appState.courses.find(x => x.code === courseCode);
+      if (c) {
+        let val = Number(targetVal) || 85;
+        c.targetAtt = Math.max(1, Math.min(99, val));
+        saveState();
+      }
+    }
+
+    function updateCourseField(courseCode, field, value) {
+      let c = appState.courses.find(x => x.code === courseCode);
+      if (c) {
+        if (typeof value === 'boolean') {
+          c[field] = value;
+        } else {
+          c[field] = Number(value);
+        }
+        saveState();
+      }
+    }
+
+    function resetAllPendingExams() {
+      appState.courses.forEach(c => {
+        if (c.mttWeight > 0) c.mttPending = false;
+        if (c.ettWeight > 0) c.ettPending = true;
+        if (c.ett2Weight > 0) c.ett2Pending = true;
+      });
+      saveState();
+    }
+
     function renderCgpaCalculator() {
       const container = document.getElementById('cgpa-courses-table-container');
       const overall = calculateOverallCGPA();
@@ -923,8 +1071,116 @@
 
       container.innerHTML = appState.courses.map(c => {
         const sc = calculateCourseScaledScore(c);
-
         let color = sc.gradePoint >= 9 ? 'text-emerald-400' : (sc.gradePoint >= 7 ? 'text-brand-400' : 'text-amber-400');
+
+        let caInputsHTML = '';
+        if (c.code === 'CSE111') {
+          caInputsHTML = `
+            <div class="space-y-1">
+              <span class="text-[10px] text-slate-400 block font-semibold">CA1-CA4 (/30 each · All Counted):</span>
+              <div class="grid grid-cols-4 gap-1.5">
+                <input type="number" min="0" max="30" value="${c.ca1}" onchange="updateCourseField('${c.code}', 'ca1', this.value)" class="w-full bg-slate-800 text-center text-white text-xs py-1 rounded border border-slate-700 font-mono">
+                <input type="number" min="0" max="30" value="${c.ca2}" onchange="updateCourseField('${c.code}', 'ca2', this.value)" class="w-full bg-slate-800 text-center text-white text-xs py-1 rounded border border-slate-700 font-mono">
+                <input type="number" min="0" max="30" value="${c.ca3}" onchange="updateCourseField('${c.code}', 'ca3', this.value)" class="w-full bg-slate-800 text-center text-white text-xs py-1 rounded border border-slate-700 font-mono">
+                <input type="number" min="0" max="30" value="${c.ca4}" onchange="updateCourseField('${c.code}', 'ca4', this.value)" class="w-full bg-slate-800 text-center text-white text-xs py-1 rounded border border-slate-700 font-mono">
+              </div>
+            </div>
+          `;
+        } else if (c.code === 'INT108') {
+          caInputsHTML = `
+            <div class="space-y-1">
+              <span class="text-[10px] text-slate-400 block font-semibold">CA1-CA3 (/20 each · Best 2 Counted):</span>
+              <div class="grid grid-cols-3 gap-1.5">
+                <input type="number" min="0" max="20" value="${c.ca1}" onchange="updateCourseField('${c.code}', 'ca1', this.value)" class="w-full bg-slate-800 text-center text-white text-xs py-1 rounded border border-slate-700 font-mono" title="CA1 out of 20">
+                <input type="number" min="0" max="20" value="${c.ca2}" onchange="updateCourseField('${c.code}', 'ca2', this.value)" class="w-full bg-slate-800 text-center text-white text-xs py-1 rounded border border-slate-700 font-mono" title="CA2 out of 20">
+                <input type="number" min="0" max="20" value="${c.ca3}" onchange="updateCourseField('${c.code}', 'ca3', this.value)" class="w-full bg-slate-800 text-center text-white text-xs py-1 rounded border border-slate-700 font-mono" title="CA3 out of 20">
+              </div>
+            </div>
+          `;
+        } else {
+          caInputsHTML = `
+            <div class="space-y-1">
+              <span class="text-[10px] text-slate-400 block font-semibold">CA1-CA3 (/30 each):</span>
+              <div class="grid grid-cols-3 gap-1.5">
+                <input type="number" min="0" max="30" value="${c.ca1}" onchange="updateCourseField('${c.code}', 'ca1', this.value)" class="w-full bg-slate-800 text-center text-white text-xs py-1 rounded border border-slate-700 font-mono">
+                <input type="number" min="0" max="30" value="${c.ca2}" onchange="updateCourseField('${c.code}', 'ca2', this.value)" class="w-full bg-slate-800 text-center text-white text-xs py-1 rounded border border-slate-700 font-mono">
+                <input type="number" min="0" max="30" value="${c.ca3}" onchange="updateCourseField('${c.code}', 'ca3', this.value)" class="w-full bg-slate-800 text-center text-white text-xs py-1 rounded border border-slate-700 font-mono">
+              </div>
+            </div>
+          `;
+        }
+
+        let mttInputHTML = '';
+        if (c.mttWeight > 0) {
+          mttInputHTML = `
+            <div class="space-y-1.5">
+              <div class="flex items-center justify-between">
+                <span class="text-[10px] text-slate-400 font-semibold">Mid-Term (${c.mttWeight}% wt):</span>
+                <label class="flex items-center gap-1 cursor-pointer">
+                  <input type="checkbox" ${c.mttPending ? 'checked' : ''} onchange="updateCourseField('${c.code}', 'mttPending', this.checked)" class="rounded text-brand-500 bg-slate-800 border-slate-700 w-3 h-3">
+                  <span class="text-[10px] ${c.mttPending ? 'text-amber-400 font-bold' : 'text-slate-400'}">Awaited</span>
+                </label>
+              </div>
+              <div class="flex items-center gap-2">
+                <input type="number" min="0" max="${c.mttMax}" value="${c.mttMarks}" ${c.mttPending ? 'disabled' : ''} onchange="updateCourseField('${c.code}', 'mttMarks', this.value)" class="w-20 bg-slate-800 text-center text-white text-xs py-1 rounded border border-slate-700 font-mono ${c.mttPending ? 'opacity-40 cursor-not-allowed' : ''}">
+                <span class="text-xs text-slate-400">/ ${c.mttMax}</span>
+                ${c.mttPending ? '<span class="text-[10px] px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30">Yet to be evaluated</span>' : ''}
+              </div>
+            </div>
+          `;
+        } else {
+          mttInputHTML = `
+            <div class="space-y-1">
+              <span class="text-[10px] text-slate-400 block font-semibold">Mid-Term:</span>
+              <p class="text-xs text-slate-500 italic py-1">No Mid-Term Exam (0% wt)</p>
+            </div>
+          `;
+        }
+
+        let ettInputHTML = '';
+        if (c.ettWeight > 0) {
+          ettInputHTML = `
+            <div class="space-y-1.5">
+              <div class="flex items-center justify-between">
+                <span class="text-[10px] text-slate-400 font-semibold">${c.code === 'INT108' ? 'Practical ETT (25% wt)' : `End-Term (${c.ettWeight}% wt)`}:</span>
+                <label class="flex items-center gap-1 cursor-pointer">
+                  <input type="checkbox" ${c.ettPending ? 'checked' : ''} onchange="updateCourseField('${c.code}', 'ettPending', this.checked)" class="rounded text-brand-500 bg-slate-800 border-slate-700 w-3 h-3">
+                  <span class="text-[10px] ${c.ettPending ? 'text-amber-400 font-bold' : 'text-slate-400'}">Awaited</span>
+                </label>
+              </div>
+              <div class="flex items-center gap-2">
+                <input type="number" min="0" max="${c.ettMax}" value="${c.ettMarks}" ${c.ettPending ? 'disabled' : ''} onchange="updateCourseField('${c.code}', 'ettMarks', this.value)" class="w-20 bg-slate-800 text-center text-white text-xs py-1 rounded border border-slate-700 font-mono ${c.ettPending ? 'opacity-40 cursor-not-allowed' : ''}">
+                <span class="text-xs text-slate-400">/ ${c.ettMax}</span>
+                ${c.ettPending ? '<span class="text-[10px] px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30">Yet to be evaluated</span>' : ''}
+              </div>
+            </div>
+          `;
+          if (c.ett2Weight > 0) {
+            ettInputHTML += `
+              <div class="space-y-1.5 pt-2 border-t border-slate-800/60">
+                <div class="flex items-center justify-between">
+                  <span class="text-[10px] text-slate-400 font-semibold">Theory ETT (${c.ett2Weight}% wt):</span>
+                  <label class="flex items-center gap-1 cursor-pointer">
+                    <input type="checkbox" ${c.ett2Pending ? 'checked' : ''} onchange="updateCourseField('${c.code}', 'ett2Pending', this.checked)" class="rounded text-brand-500 bg-slate-800 border-slate-700 w-3 h-3">
+                    <span class="text-[10px] ${c.ett2Pending ? 'text-amber-400 font-bold' : 'text-slate-400'}">Awaited</span>
+                  </label>
+                </div>
+                <div class="flex items-center gap-2">
+                  <input type="number" min="0" max="${c.ett2Max}" value="${c.ett2Marks}" ${c.ett2Pending ? 'disabled' : ''} onchange="updateCourseField('${c.code}', 'ett2Marks', this.value)" class="w-20 bg-slate-800 text-center text-white text-xs py-1 rounded border border-slate-700 font-mono ${c.ett2Pending ? 'opacity-40 cursor-not-allowed' : ''}">
+                  <span class="text-xs text-slate-400">/ ${c.ett2Max}</span>
+                  ${c.ett2Pending ? '<span class="text-[10px] px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30">Yet to be evaluated</span>' : ''}
+                </div>
+              </div>
+            `;
+          }
+        } else {
+          ettInputHTML = `
+            <div class="space-y-1">
+              <span class="text-[10px] text-slate-400 block font-semibold">End-Term:</span>
+              <p class="text-xs text-slate-500 italic py-1">No End-Term Exam (100% Continuous)</p>
+            </div>
+          `;
+        }
 
         return `
           <div class="glass-card rounded-2xl p-5 border border-slate-800 hover:border-slate-700 transition space-y-4">
@@ -934,18 +1190,26 @@
                   ${c.code}
                 </span>
                 <div>
-                  <h4 class="font-bold text-white text-base">${c.title}</h4>
-                  <p class="text-[11px] text-slate-400">${c.credits} Credits · <span class="text-slate-300 font-medium">${c.caRule}</span></p>
+                  <div class="flex items-center gap-2">
+                    <h4 class="font-bold text-white text-base">${c.title}</h4>
+                    <span class="px-2 py-0.5 rounded text-[10px] font-extrabold ${c.credits === 4 ? 'bg-indigo-500/20 text-indigo-300 border border-indigo-500/30' : 'bg-slate-800 text-slate-300'}">${c.credits} Credits</span>
+                  </div>
+                  <p class="text-[11px] text-slate-400 mt-0.5">
+                    <span class="text-slate-300 font-medium">${c.caRule}</span>
+                  </p>
                 </div>
               </div>
 
               <div class="flex items-center gap-4">
                 <div class="text-right">
-                  <span class="text-[10px] text-slate-400 block font-semibold">TOTAL SCORE</span>
+                  <div class="flex items-center justify-end gap-1.5">
+                    <span class="text-[10px] text-slate-400 block font-semibold">CURRENT SCORE</span>
+                    ${sc.isPartial ? '<span class="text-[9px] px-1.5 py-0.2 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30 font-bold">Evaluated: ' + sc.evalWeight + '%</span>' : '<span class="text-[9px] px-1.5 py-0.2 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 font-bold">100% Evaluated</span>'}
+                  </div>
                   <span class="text-lg font-bold font-mono text-white">${sc.totalScore}%</span>
                 </div>
                 <div class="text-right pl-3 border-l border-slate-800">
-                  <span class="text-[10px] text-slate-400 block font-semibold">GRADE</span>
+                  <span class="text-[10px] text-slate-400 block font-semibold">PROJECTED GRADE</span>
                   <span class="text-xl font-extrabold font-mono ${color}">${sc.grade} (${sc.gradePoint} GP)</span>
                 </div>
               </div>
@@ -962,16 +1226,47 @@
               </div>
               <div>
                 <span class="text-[10px] text-slate-400 block">Mid-Term (${c.mttWeight}%)</span>
-                <span class="font-bold text-amber-300">${c.mttWeight > 0 ? `${sc.mttEarned} / ${c.mttWeight}` : 'No MTT'}</span>
+                <span class="font-bold ${sc.isMttPending ? 'text-amber-300 font-mono italic' : 'text-amber-300'}">${sc.mttEarned} ${!sc.isMttPending && c.mttWeight > 0 ? '/ ' + c.mttWeight : ''}</span>
               </div>
               <div>
                 <span class="text-[10px] text-slate-400 block">End-Term (${c.ettWeight + (c.ett2Weight||0)}%)</span>
-                <span class="font-bold text-emerald-300">${(c.ettWeight + c.ett2Weight) > 0 ? `${(Number(sc.ettEarned) + Number(sc.ett2Earned)).toFixed(1)} / ${c.ettWeight + c.ett2Weight}` : 'No ETT'}</span>
+                <span class="font-bold ${sc.isEttPending ? 'text-amber-300 font-mono italic' : 'text-emerald-300'}">${sc.ettEarned} ${!sc.isEttPending && (c.ettWeight + c.ett2Weight) > 0 ? '/ ' + (c.ettWeight + c.ett2Weight) : ''}</span>
+              </div>
+            </div>
+
+            <div class="bg-slate-950/60 p-3.5 rounded-xl border border-slate-800/80 space-y-3">
+              <div class="flex items-center justify-between text-xs border-b border-slate-800/60 pb-2">
+                <span class="font-bold text-slate-300 flex items-center gap-1.5">
+                  <i class="fa-solid fa-pen-to-square text-brand-400"></i> Edit Marks & Evaluation Status:
+                </span>
+                <span class="text-[10px] text-slate-400">Uncheck 'Awaited' once result is declared</span>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+                <div>
+                  <div class="flex items-center justify-between mb-1">
+                    <span class="text-[10px] text-slate-400 font-semibold">Attendance (/5):</span>
+                    <span class="text-[10px] text-brand-400 font-bold font-mono">${c.attWeight}% weight</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <input type="number" min="0" max="5" step="0.5" value="${c.attScore}" onchange="updateCourseField('${c.code}', 'attScore', this.value)" class="w-20 bg-slate-800 text-center text-white text-xs py-1 rounded border border-slate-700 font-mono">
+                    <span class="text-xs text-slate-400">/ 5 Marks</span>
+                  </div>
+                </div>
+
+                <div>
+                  ${caInputsHTML}
+                </div>
+
+                <div class="space-y-2">
+                  ${mttInputHTML}
+                  ${ettInputHTML}
+                </div>
               </div>
             </div>
 
             <div class="flex flex-wrap items-center justify-between text-xs text-slate-400 pt-1">
-              <span>Credit Points Earned: <strong class="text-white">${c.credits} × ${sc.gradePoint} = ${sc.creditPoints}</strong></span>
+              <span>Credit Points Earned: <strong class="text-white">${c.credits} × ${sc.gradePoint} = ${sc.creditPoints}</strong> (Weight: ${sc.evalWeight}% evaluated)</span>
               <button onclick="askAiResourcesForCourse('${c.code}', '${c.title}')" class="text-brand-400 hover:text-brand-300 font-semibold flex items-center gap-1">
                 <i class="fa-solid fa-graduation-cap"></i> View Study Resources
               </button>
@@ -986,9 +1281,11 @@
       appState.courses.forEach(c => {
         if (c.ettMax > 0) {
           c.ettMarks = Math.round((Number(pct) / 100) * c.ettMax);
+          c.ettPending = false;
         }
         if (c.ett2Max > 0) {
           c.ett2Marks = Math.round((Number(pct) / 100) * c.ett2Max);
+          c.ett2Pending = false;
         }
       });
       renderCgpaCalculator();
@@ -998,7 +1295,7 @@
       let insight = "";
       if (val >= 9.0) insight = "Outstanding! Scoring this level secures a 9.0+ SGPA and Dean's List honor.";
       else if (val >= 8.0) insight = "Great! You comfortably clear the 8.0 SGPA placement eligibility cutoff.";
-      else if (val >= 7.0) insight = "Good. Target higher marks in 4-credit courses (CSE326 & MTH165) to cross 8.0.";
+      else if (val >= 7.0) insight = "Good. Target higher marks in 4-credit courses (MTH165, INT108 & MEC136) to cross 8.0.";
       else insight = "Warning: Focus immediate revision on weak units to prevent grade slippage.";
 
       document.getElementById('cgpa-target-insight').innerText = insight;
@@ -1243,9 +1540,11 @@
       }
 
       container.innerHTML = classes.map((item, idx) => {
-        const course = appState.courses.find(c => c.code === item.code) || { title: item.code };
+        const course = appState.courses.find(c => c.code === item.code) || { title: item.code, code: item.code, targetAtt: 85 };
         const logKey = `${day}_${item.id}`;
         const currentStatus = appState.dailyAttendanceLogs[logKey] || null;
+        const targetPlan = calculateTargetAttendance(course, course.targetAtt || 85);
+        const attStats = calculateCourseAttendance(course);
 
         return `
           <div class="glass-card rounded-2xl p-4 sm:p-5 border-slate-800 hover:border-slate-700 transition space-y-3.5">
@@ -1255,8 +1554,11 @@
                   ${item.code}
                 </span>
                 <div>
-                  <h4 class="font-bold text-white text-sm">${course.title}</h4>
-                  <p class="text-[11px] text-slate-400">
+                  <div class="flex items-center gap-2">
+                    <h4 class="font-bold text-white text-sm">${course.title}</h4>
+                    <span class="text-[10px] text-slate-400 font-semibold bg-slate-800/80 px-2 py-0.5 rounded">${course.credits} Credits</span>
+                  </div>
+                  <p class="text-[11px] text-slate-400 mt-0.5">
                     <span class="font-semibold text-amber-400"><i class="fa-regular fa-clock mr-1"></i>${item.time}</span> · 
                     <span>Room ${item.room}</span> · 
                     <span class="text-slate-300 font-medium">${item.type}</span>
@@ -1266,6 +1568,27 @@
 
               <div>
                 ${getStatusBadge(currentStatus)}
+              </div>
+            </div>
+
+            <div class="p-3 bg-slate-950/70 rounded-xl border border-slate-800/80 flex flex-wrap items-center justify-between gap-2.5 text-xs">
+              <div class="flex items-center gap-2">
+                <span class="text-slate-400 font-semibold">Subject Attendance:</span>
+                <span class="font-bold font-mono ${attStats.isDanger ? 'text-rose-400' : 'text-emerald-400'}">
+                  ${attStats.pct}% (${attStats.effectiveAttended}/${attStats.totalHeld})
+                </span>
+                ${attStats.isDanger ? '<span class="text-[10px] px-2 py-0.5 rounded bg-rose-500/20 text-rose-400 border border-rose-500/30 font-bold">Below 75%</span>' : ''}
+              </div>
+
+              <div class="flex flex-wrap items-center gap-2">
+                <div class="flex items-center gap-1.5 bg-slate-900 px-2 py-1 rounded-lg border border-slate-800">
+                  <span class="text-[11px] text-slate-400 font-semibold">Target:</span>
+                  <input type="number" min="50" max="99" value="${targetPlan.target}" onchange="updateCourseTarget('${course.code}', this.value)" class="w-12 bg-slate-800 text-center text-white font-mono font-bold text-xs rounded border border-slate-700 py-0.5 focus:outline-none focus:border-brand-500">
+                  <span class="text-[11px] text-slate-400 font-semibold">%</span>
+                </div>
+                <span class="px-2.5 py-1 rounded-lg border text-[11px] font-bold ${targetPlan.badgeClass}">
+                  ${targetPlan.statusText}
+                </span>
               </div>
             </div>
 
@@ -1456,99 +1779,58 @@
       container.innerHTML = appState.courses.map(c => {
         const attStats = calculateCourseAttendance(c);
         const sc = calculateCourseScaledScore(c);
+        const targetPlan = calculateTargetAttendance(c, c.targetAtt || 85);
 
         return `
-          <div class="glass-card rounded-2xl p-5 border ${attStats.isDanger ? 'border-rose-500/80 bg-rose-950/10' : 'border-slate-800'} space-y-4">
-            
-            <div class="flex items-start justify-between">
+          <div class="glass-card rounded-2xl p-6 border-slate-800 hover:border-slate-700 transition space-y-5">
+            <div class="flex flex-wrap items-start justify-between gap-3">
               <div>
                 <div class="flex items-center gap-2">
-                  <span class="px-2.5 py-0.5 rounded bg-brand-500/20 text-brand-400 font-mono font-bold text-xs border border-brand-500/30">${c.code}</span>
-                  <span class="text-xs text-slate-400">${c.credits} Credits</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-brand-500/20 text-brand-400 font-mono font-bold text-xs border border-brand-500/30">${c.code}</span>
+                  <span class="text-xs px-2 py-0.5 rounded font-extrabold ${c.credits === 4 ? 'bg-indigo-500/20 text-indigo-300 border border-indigo-500/30' : 'bg-slate-800 text-slate-300'}">${c.credits} Credits</span>
                 </div>
                 <h3 class="text-base font-bold text-white mt-1">${c.title}</h3>
-                <p class="text-[11px] text-slate-400 mt-0.5 font-medium">${c.caRule}</p>
+                <p class="text-xs text-slate-400">${c.caRule}</p>
               </div>
+
               <div class="text-right">
-                <span class="text-[10px] text-slate-400 block font-semibold">PREDICTED GRADE</span>
-                <span class="text-lg font-bold font-mono text-emerald-400">${sc.grade} (${sc.totalScore}%)</span>
+                <span class="text-[10px] text-slate-400 block font-semibold">ATTENDANCE</span>
+                <span class="text-lg font-bold font-mono ${attStats.isDanger ? 'text-rose-400' : 'text-emerald-400'}">${attStats.pct}%</span>
               </div>
             </div>
 
-            ${attStats.isDanger ? `
-              <div class="p-2.5 rounded-xl bg-rose-500/20 border border-rose-500/40 text-rose-300 text-xs font-bold flex items-center gap-2 animate-pulse">
-                <i class="fa-solid fa-triangle-exclamation text-sm"></i>
-                <span>attendance below required criteria (< 75%) — ${attStats.marginText}</span>
+            <div class="p-3 bg-slate-950/70 rounded-xl border border-slate-800 flex flex-wrap items-center justify-between gap-2.5 text-xs">
+              <div class="flex items-center gap-2">
+                <span class="text-slate-400 font-semibold">Attendance Target:</span>
+                <div class="flex items-center gap-1 bg-slate-900 px-2 py-1 rounded-lg border border-slate-800">
+                  <input type="number" min="50" max="99" value="${targetPlan.target}" onchange="updateCourseTarget('${c.code}', this.value)" class="w-12 bg-slate-800 text-center text-white font-mono font-bold text-xs rounded border border-slate-700 py-0.5">
+                  <span class="text-slate-400 font-bold">%</span>
+                </div>
               </div>
-            ` : ''}
+              <span class="px-2.5 py-1 rounded-lg border text-[11px] font-bold ${targetPlan.badgeClass}">
+                ${targetPlan.statusText}
+              </span>
+            </div>
 
-            <div class="grid grid-cols-4 gap-2 bg-slate-900/80 p-3 rounded-xl border border-slate-800 text-center text-xs">
-              <div>
-                <span class="text-[10px] text-slate-400 block">Present</span>
-                <span class="font-bold text-emerald-400">${attStats.present}</span>
+            <div class="space-y-2">
+              <div class="flex justify-between text-xs text-slate-400">
+                <span>Syllabus Coverage</span>
+                <span class="font-bold text-white font-mono">${c.units.filter(u => u.status === 'completed').length} / ${c.units.length} Units</span>
               </div>
-              <div>
-                <span class="text-[10px] text-indigo-400 block">Duty Leave</span>
-                <span class="font-bold text-indigo-300">${attStats.dl}</span>
-              </div>
-              <div>
-                <span class="text-[10px] text-rose-400 block">Absent</span>
-                <span class="font-bold text-rose-400">${attStats.absent}</span>
-              </div>
-              <div>
-                <span class="text-[10px] text-slate-400 block">Att %</span>
-                <span class="font-extrabold ${attStats.isDanger ? 'text-rose-400 font-mono' : 'text-emerald-400'}">${attStats.pct}%</span>
+              <div class="w-full bg-slate-800 rounded-full h-2 overflow-hidden">
+                <div class="bg-brand-500 h-2 rounded-full" style="width: ${(c.units.filter(u => u.status === 'completed').length / c.units.length) * 100}%"></div>
               </div>
             </div>
 
-            <div class="bg-slate-900/60 p-3 rounded-xl border border-slate-800 text-xs space-y-2">
-              <div class="flex items-center justify-between">
-                <span class="text-[11px] font-bold text-slate-300">Continuous Assessment Inputs</span>
-                <span class="text-brand-400 font-bold">Scaled: ${sc.caScaled} / ${c.caWeight}</span>
-              </div>
-              <div class="grid ${c.code === 'CSE111' ? 'grid-cols-4' : 'grid-cols-3'} gap-2">
-                <div>
-                  <span class="text-[10px] text-slate-400 block">CA 1 (/30)</span>
-                  <input type="number" min="0" max="30" value="${c.ca1}" onchange="updateCourseCA('${c.id}', 'ca1', this.value)" class="w-full bg-slate-800 text-white font-bold p-1 rounded border border-slate-700 text-center">
-                </div>
-                <div>
-                  <span class="text-[10px] text-slate-400 block">CA 2 (/30)</span>
-                  <input type="number" min="0" max="30" value="${c.ca2}" onchange="updateCourseCA('${c.id}', 'ca2', this.value)" class="w-full bg-slate-800 text-white font-bold p-1 rounded border border-slate-700 text-center">
-                </div>
-                <div>
-                  <span class="text-[10px] text-slate-400 block">CA 3 (/30)</span>
-                  <input type="number" min="0" max="30" value="${c.ca3}" onchange="updateCourseCA('${c.id}', 'ca3', this.value)" class="w-full bg-slate-800 text-white font-bold p-1 rounded border border-slate-700 text-center">
-                </div>
-                ${c.code === 'CSE111' ? `
-                  <div>
-                    <span class="text-[10px] text-slate-400 block">CA 4 (/30)</span>
-                    <input type="number" min="0" max="30" value="${c.ca4||25}" onchange="updateCourseCA('${c.id}', 'ca4', this.value)" class="w-full bg-slate-800 text-white font-bold p-1 rounded border border-slate-700 text-center">
-                  </div>
-                ` : ''}
-              </div>
-            </div>
-
-            <div class="flex items-center justify-between text-xs pt-1">
-              <button onclick="askAiResourcesForCourse('${c.code}', '${c.title}')" class="text-amber-400 hover:text-amber-300 font-bold flex items-center gap-1.5">
-                <i class="fa-brands fa-youtube text-red-500"></i>
-                <span>Find Playlists & Notes</span>
-              </button>
-              <button onclick="switchTab('cgpa')" class="text-emerald-400 hover:underline text-[11px] font-semibold">
-                Open in CGPA Calculator →
+            <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs">
+              <span class="text-slate-400">Current Grade: <strong class="text-white">${sc.grade} (${sc.totalScore}%)</strong></span>
+              <button onclick="askAiResourcesForCourse('${c.code}', '${c.title}')" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-brand-400 font-semibold flex items-center gap-1.5 transition">
+                <i class="fa-solid fa-book-open"></i> Syllabus & AI Resources
               </button>
             </div>
-
           </div>
         `;
       }).join('');
-    }
-
-    function updateCourseCA(courseId, caField, val) {
-      const c = appState.courses.find(x => x.id === courseId);
-      if (c) {
-        c[caField] = Number(val);
-        saveState();
-      }
     }
 
     function renderExamHub() {
