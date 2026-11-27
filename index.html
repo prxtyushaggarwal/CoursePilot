@@ -830,12 +830,21 @@
       isLoggedIn: true
     };
 
+    function getRealWorldToday() {
+      const days = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+      return days[new Date().getDay()];
+    }
+
     let appState = JSON.parse(localStorage.getItem('coursepilot_state_v5')) || {
-      currentDay: "Thursday",
+      currentDay: getRealWorldToday(),
       days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
       courses: initialAcademicCourses,
       dailyAttendanceLogs: {}
     };
+
+    if (!sessionStorage.getItem('coursepilot_user_day_override')) {
+      appState.currentDay = getRealWorldToday();
+    }
 
     if (appState && appState.courses) {
       initialAcademicCourses.forEach(initC => {
@@ -1356,23 +1365,48 @@
 
     function renderDayPills() {
       const container = document.getElementById('day-pills');
-      container.innerHTML = appState.days.map(d => `
-        <button onclick="selectTimetableDay('${d}')" class="px-2.5 py-1 rounded-lg text-xs font-bold transition ${
-          appState.currentDay === d 
-          ? 'bg-brand-600 text-white shadow' 
-          : 'bg-slate-800 hover:bg-slate-700 text-slate-300'
-        }">${d.substring(0, 3)}</button>
-      `).join('');
+      const today = getRealWorldToday();
+      container.innerHTML = appState.days.map(d => {
+        const isSelected = appState.currentDay === d;
+        const isToday = d === today;
+        return `
+          <button onclick="selectTimetableDay('${d}')" class="px-2.5 py-1 rounded-lg text-xs font-bold transition flex items-center gap-1.5 ${
+            isSelected 
+            ? 'bg-brand-600 text-white shadow-md shadow-brand-600/30 ring-1 ring-brand-400/40' 
+            : 'bg-slate-800 hover:bg-slate-700 text-slate-300'
+          }">
+            <span>${d.substring(0, 3)}</span>
+            ${isToday ? '<span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" title="Today"></span>' : ''}
+          </button>
+        `;
+      }).join('');
     }
 
     function selectTimetableDay(d) {
+      sessionStorage.setItem('coursepilot_user_day_override', 'true');
       appState.currentDay = d;
       saveState();
     }
 
+    function jumpToTodaySchedule() {
+      sessionStorage.removeItem('coursepilot_user_day_override');
+      appState.currentDay = getRealWorldToday();
+      saveState();
+    }
+
     function renderDailySchedule() {
-      const day = appState.currentDay || "Thursday";
-      document.getElementById('daily-schedule-title').innerText = `Class Schedule · ${day}`;
+      const today = getRealWorldToday();
+      const day = appState.currentDay || today;
+      const isToday = day === today;
+
+      const titleEl = document.getElementById('daily-schedule-title');
+      titleEl.innerHTML = `
+        <span>Class Schedule · ${day}</span>
+        ${isToday 
+          ? '<span class="text-[11px] px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 font-bold ml-2 inline-flex items-center gap-1"><i class="fa-solid fa-circle text-[7px] text-emerald-400 animate-pulse"></i> Today</span>' 
+          : '<button onclick="jumpToTodaySchedule()" class="text-[11px] px-2.5 py-0.5 rounded-full bg-slate-800 hover:bg-slate-700 text-brand-400 border border-slate-700 font-bold ml-2 transition inline-flex items-center gap-1"><i class="fa-solid fa-rotate-left"></i> Jump to Today (' + today.substring(0,3) + ')</button>'
+        }
+      `;
 
       const container = document.getElementById('daily-classes-container');
       const classes = timetableSchedule[day] || [];
