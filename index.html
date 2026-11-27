@@ -211,7 +211,7 @@
           </div>
           <div class="text-3xl font-extrabold text-indigo-300 mt-1" id="stat-att-margin">+14</div>
           <div class="text-[11px] text-slate-400 mt-2" id="stat-att-margin-sub">
-            Safe lectures you can bunk without dropping < 75%
+            Safe lectures you can leave without dropping < 75%
           </div>
         </div>
 
@@ -987,7 +987,7 @@
       const currentPct = totalHeld > 0 ? ((effectiveAttended / totalHeld) * 100) : 100;
       const currentPctRounded = Math.round(currentPct * 10) / 10;
 
-      let canBunk = 0;
+      let canLeave = 0;
       let mustAttend = 0;
       let statusText = "";
       let badgeClass = "";
@@ -996,7 +996,7 @@
         return {
           target,
           currentPct: currentPctRounded,
-          canBunk: 0,
+          canLeave: 0,
           mustAttend: 0,
           statusText: "Target must be 1% to 99%",
           badgeClass: "bg-slate-800 text-slate-400 border-slate-700"
@@ -1004,13 +1004,13 @@
       }
 
       if (currentPctRounded >= target) {
-        canBunk = Math.floor((100 * effectiveAttended - target * totalHeld) / target);
-        canBunk = Math.max(0, canBunk);
-        if (canBunk > 0) {
-          statusText = `Can safely bunk ${canBunk} class${canBunk > 1 ? 'es' : ''} for ≥${target}%`;
+        canLeave = Math.floor((100 * effectiveAttended - target * totalHeld) / target);
+        canLeave = Math.max(0, canLeave);
+        if (canLeave > 0) {
+          statusText = `Can safely leave ${canLeave} class${canLeave > 1 ? 'es' : ''} for ≥${target}%`;
           badgeClass = "bg-emerald-500/20 text-emerald-300 border-emerald-500/40";
         } else {
-          statusText = `On the edge! 0 bunks left for ${target}%`;
+          statusText = `On the edge! 0 leaves left for ${target}%`;
           badgeClass = "bg-amber-500/20 text-amber-300 border-amber-500/40";
         }
       } else {
@@ -1023,7 +1023,7 @@
       return {
         target,
         currentPct: currentPctRounded,
-        canBunk,
+        canLeave,
         mustAttend,
         statusText,
         badgeClass,
@@ -1256,8 +1256,8 @@
 
       let marginText = "";
       if (pctRounded >= 75.0) {
-        const safeBunks = Math.floor((effectiveAttended - 0.75 * totalHeld) / 0.75);
-        marginText = safeBunks > 0 ? `Can bunk ${safeBunks} more classes safely` : `On verge! Do not miss next class`;
+        const safeLeaves = Math.floor((effectiveAttended - 0.75 * totalHeld) / 0.75);
+        marginText = safeLeaves > 0 ? `Can leave ${safeLeaves} more classes safely` : `On verge! Do not miss next class`;
       } else {
         const needed = Math.ceil((0.75 * totalHeld - effectiveAttended) / 0.25);
         marginText = `Must attend ${needed} consecutive classes to reach 75%`;
@@ -1551,7 +1551,7 @@
           <span class="text-emerald-400 font-semibold">Eligible (Threshold: 75%)</span>
         `;
         document.getElementById('stat-att-margin').innerText = `+${overall.safeMargin}`;
-        document.getElementById('stat-att-margin-sub').innerText = `Safe lectures you can bunk without dropping < 75%`;
+        document.getElementById('stat-att-margin-sub').innerText = `Safe lectures you can leave without dropping < 75%`;
       }
 
       if (overall.dangerList.length > 0) {
